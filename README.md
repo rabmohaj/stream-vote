@@ -1,0 +1,7 @@
+# StreamVote
+
+StreamVote is a decentralized autonomous organization platform that revolutionizes community governance through quadratic voting combined with continuous liquid democracy. The system enables dynamic resource allocation via participatory budgeting mechanisms, allowing community members to distribute percentage-based funding across multiple concurrent initiatives rather than binary proposal outcomes.
+
+The platform implements Temporal Weighted Quadratic Consensus, a novel mechanism that adjusts voting influence based on historical accuracy, peer-verified domain expertise, and temporal decay functions to prevent gaming. Smart contracts utilize a three-tier architecture featuring governance token streaming contracts, milestone-tracking proposal execution contracts, and reputation oracle contracts that aggregate cross-platform activity and expertise signals.
+
+StreamVote addresses critical challenges in democratic governance by preventing whale manipulation while rewarding consistent valuable contributors through merit-based systems. The platform serves large organizations, open source projects, investment cooperatives, and municipal governments with transparent processes, dispute resolution through expert jury pools, and interoperability bridges enabling cross-DAO collaboration.
